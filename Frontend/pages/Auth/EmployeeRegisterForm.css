@@ -1,0 +1,122 @@
+/* Page container with animated background */
+.employee-register-page {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+  }
+  
+  /* Floating gradient animation */
+  .animated-bg {
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    background: linear-gradient(135deg, #2563eb, #1e40af, #3b82f6, #60a5fa);
+    animation: floatBg 15s ease-in-out infinite;
+    filter: blur(100px);
+    z-index: 0;
+  }
+  
+  @keyframes floatBg {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    50% { transform: translate(-50%, -55%) rotate(180deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+  
+  /* Form container above animation */
+  .employee-register-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Header */
+  .employee-header h2 {
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+  }
+  
+  .employee-header p {
+    color: #374151;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  
+  /* Form styles */
+  .employee-register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .employee-register-form input {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    transition: 0.3s;
+  }
+  
+  .employee-register-form input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+  }
+  
+  /* Buttons */
+  .form-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    margin-top: 12px;
+  }
+  
+  .back-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #2563eb;
+    background: #ffffff;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .back-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+  }
+  
+  .submit-btn {
+    flex: 1;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background: #1e40af;
+  }
+  
+  /* Error message */
+  .error-message {
+    color: red;
+    margin-top: 8px;
+    text-align: center;
+  }
+  

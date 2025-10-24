@@ -1,0 +1,45 @@
+.hired-candidates-page {
+  max-width: 1000px;
+  margin: 24px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.hired-candidates-page h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+table th, table td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.pagination button:hover {
+  background: #1d4ed8;
+}
+
+.pagination span {
+  font-weight: 500;
+}

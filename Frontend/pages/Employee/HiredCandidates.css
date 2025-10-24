@@ -1,0 +1,120 @@
+/* HiredCandidates.css */
+
+/* Container for the page */
+.hired-container {
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 0 20px;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #1f2937;
+  }
+  
+  /* Page heading */
+  .hired-container h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #111827;
+  }
+  
+  /* Input section */
+  .hired-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+    justify-content: center;
+  }
+  
+  .hired-inputs input {
+    padding: 10px 12px;
+    width: 180px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+  }
+  
+  .hired-inputs input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.3);
+    outline: none;
+  }
+  
+  .hired-inputs button {
+    padding: 10px 20px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .hired-inputs button:hover {
+    background-color: #2563eb;
+  }
+  
+  /* Message text */
+  .message {
+    color: #6b7280;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  
+  .error-message {
+    color: #ef4444;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  
+  /* Candidate card */
+  .candidate-card {
+    background-color: gainsboro;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .candidate-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .candidate-card p {
+    margin: 6px 0;
+    line-height: 1.5;
+  }
+  
+  .candidate-card a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .candidate-card a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .hired-inputs {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .hired-inputs input {
+      width: 100%;
+    }
+  
+    .hired-inputs button {
+      width: 100%;
+    }
+  }
+  

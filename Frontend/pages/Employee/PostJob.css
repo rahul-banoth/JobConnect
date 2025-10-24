@@ -1,0 +1,73 @@
+.postjob-form-container {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 400px; /* reduced width */
+  margin: 60px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-title {
+  font-size: 28px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+.postjob-form input,
+.postjob-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 12px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.postjob-form input:focus,
+.postjob-form textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 5px rgba(56, 189, 248, 0.5);
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: center; /* center the button */
+  margin-top: 16px;
+}
+
+.post-btn {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px 25px; /* slightly bigger for emphasis */
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.post-btn:hover {
+  background-color: #2563eb;
+}
+
+.error-message {
+  color: red;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.success-message {
+  color: green;
+  margin-top: 12px;
+  font-size: 14px;
+}

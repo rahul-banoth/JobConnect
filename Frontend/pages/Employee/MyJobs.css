@@ -1,0 +1,93 @@
+.myjobs-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    color: #1f2937;
+  }
+  
+  .myjobs-title {
+    font-size: 1.8rem;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 2px solid #2563eb;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  
+  .loading-text,
+  .no-jobs {
+    text-align: center;
+    color: #6b7280;
+    font-size: 1.1rem;
+  }
+  
+  .error-text {
+    color: red;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .jobs-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .job-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
+  }
+  
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  
+  .status-badge.open {
+    background: #dbeafe;
+    color: #1e3a8a;
+  }
+  
+  .status-badge.closed {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+  
+  .view-btn {
+    margin-top: 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+    width: 100%;
+  }
+  
+  .view-btn:hover {
+    background: #1e40af;
+  }
+  

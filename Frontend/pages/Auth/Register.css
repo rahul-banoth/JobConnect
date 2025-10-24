@@ -1,0 +1,155 @@
+/* Full page container */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: 'Arial', sans-serif;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  border-radius: 15px;
+
+ /* Light neutral background */
+}
+
+/* Header above the registration card */
+.register-header {
+  text-align: center;
+  margin-bottom: 24px;
+  color: purple;
+}
+
+.register-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.register-header h3 {
+  font-size: 16px;
+  color: black;
+}
+
+/* Card containing the role selection and form */
+.register-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px 24px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Register title inside the card */
+.register-card h2 {
+  font-size: 28px;
+  color: #2563eb;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Role selection buttons container */
+.role-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  background: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Form container for JobSeeker / Employer forms */
+.register-form-container {
+  margin-top: 12px;
+}
+
+/* Input fields styling inside forms */
+.register-form-container input,
+.register-form-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.register-form-container input:focus,
+.register-form-container textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* Form buttons */
+.register-form-container .form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.register-form-container .form-buttons button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Back to login button */
+.register-form-container .form-buttons .back-btn {
+  border: 1px solid #2563eb;
+  background: #ffffff;
+  color: #2563eb;
+}
+
+.register-form-container .form-buttons .back-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* Submit button */
+.register-form-container .form-buttons .submit-btn {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.register-form-container .form-buttons .submit-btn:hover {
+  background: #1e40af;
+}
+
+/* Error messages */
+.register-form-container .error-message {
+  color: red;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 480px) {
+  .role-buttons {
+    flex-direction: column;
+  }
+}

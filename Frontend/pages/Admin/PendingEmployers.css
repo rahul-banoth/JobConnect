@@ -1,0 +1,102 @@
+.pending-employers-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #1f2937;
+  }
+  
+  .pending-employers-page h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #111827;
+  }
+  
+  .pending-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  }
+  
+  .pending-table th,
+  .pending-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+  }
+  
+  .pending-table th {
+    background-color: #f3f4f6;
+    color: #374151;
+  }
+  
+  .pending-table tr:hover {
+    background-color: #f9fafb;
+  }
+  
+  .reason-input {
+    width: 90%;
+    padding: 6px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+  }
+  
+  .approve-btn,
+  .reject-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 6px;
+    transition: all 0.2s ease;
+  }
+  
+  .approve-btn {
+    background-color: #10b981;
+    color: white;
+  }
+  
+  .approve-btn:hover {
+    background-color: #059669;
+  }
+  
+  .reject-btn {
+    background-color: #ef4444;
+    color: white;
+  }
+  
+  .reject-btn:hover {
+    background-color: #dc2626;
+  }
+  .pagination {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+  }
+  
+  .pagination button {
+    padding: 8px 14px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .pagination button:hover {
+    background-color: #1d4ed8;
+  }
+  
+  .pagination span {
+    font-size: 16px;
+    color: #111827;
+    font-weight: 500;
+  }
+    
